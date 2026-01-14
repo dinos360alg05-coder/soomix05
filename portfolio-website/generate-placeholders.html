@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Project Images</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 { color: #3b82f6; }
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        canvas {
+            display: block;
+            margin: 20px 0;
+            border: 2px solid #ccc;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .download-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 5px;
+        }
+        .download-btn:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body>
+    <h1>📸 Generate Project Placeholder Images</h1>
+    
+    <div class="instructions">
+        <h2>Instructions:</h2>
+        <ol>
+            <li>Right-click each image below</li>
+            <li>Select "Save image as..."</li>
+            <li>Save them in <code>assets/images/</code> folder with these exact names:
+                <ul>
+                    <li>project1.jpg</li>
+                    <li>project2.jpg</li>
+                    <li>project3.jpg</li>
+                    <li>project4.jpg</li>
+                </ul>
+            </li>
+        </ol>
+        <p><strong>Or use real project screenshots instead!</strong></p>
+    </div>
+
+    <h3>Project 1 - E-commerce Website</h3>
+    <canvas id="canvas1" width="1200" height="675"></canvas>
+
+    <h3>Project 2 - Weather App</h3>
+    <canvas id="canvas2" width="1200" height="675"></canvas>
+
+    <h3>Project 3 - Task Manager</h3>
+    <canvas id="canvas3" width="1200" height="675"></canvas>
+
+    <h3>Project 4 - Restaurant Website</h3>
+    <canvas id="canvas4" width="1200" height="675"></canvas>
+
+    <script>
+        function createPlaceholder(canvasId, title, subtitle, colors) {
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            
+            // Create gradient background
+            const gradient = ctx.createLinearGradient(0, 0, 1200, 675);
+            gradient.addColorStop(0, colors[0]);
+            gradient.addColorStop(1, colors[1]);
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 1200, 675);
+            
+            // Add subtle pattern
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.1)';
+            for (let i = 0; i < 20; i++) {
+                for (let j = 0; j < 20; j++) {
+                    if ((i + j) % 2 === 0) {
+                        ctx.fillRect(i * 60, j * 60, 30, 30);
+                    }
+                }
+            }
+            
+            // Add title
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 72px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(title, 600, 280);
+            
+            // Add subtitle
+            ctx.font = '36px Arial';
+            ctx.fillText(subtitle, 600, 360);
+            
+            // Add decorative elements
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.3)';
+            ctx.lineWidth = 3;
+            ctx.strokeRect(100, 100, 1000, 475);
+            
+            // Add corner brackets
+            ctx.strokeStyle = 'white';
+            ctx.lineWidth = 4;
+            // Top left
+            ctx.beginPath();
+            ctx.moveTo(120, 150);
+            ctx.lineTo(120, 120);
+            ctx.lineTo(150, 120);
+            ctx.stroke();
+            // Top right
+            ctx.beginPath();
+            ctx.moveTo(1050, 120);
+            ctx.lineTo(1080, 120);
+            ctx.lineTo(1080, 150);
+            ctx.stroke();
+            // Bottom left
+            ctx.beginPath();
+            ctx.moveTo(150, 555);
+            ctx.lineTo(120, 555);
+            ctx.lineTo(120, 525);
+            ctx.stroke();
+            // Bottom right
+            ctx.beginPath();
+            ctx.moveTo(1080, 525);
+            ctx.lineTo(1080, 555);
+            ctx.lineTo(1050, 555);
+            ctx.stroke();
+        }
+        
+        // Generate all placeholders
+        createPlaceholder('canvas1', 'E-commerce Website', 'React • Node.js • MongoDB', ['#3b82f6', '#8b5cf6']);
+        createPlaceholder('canvas2', 'Weather App', 'JavaScript • API • CSS3', ['#10b981', '#3b82f6']);
+        createPlaceholder('canvas3', 'Task Manager App', 'React • LocalStorage', ['#8b5cf6', '#ec4899']);
+        createPlaceholder('canvas4', 'Restaurant Website', 'HTML • CSS • JavaScript', ['#f59e0b', '#ef4444']);
+    </script>
+</body>
+</html>

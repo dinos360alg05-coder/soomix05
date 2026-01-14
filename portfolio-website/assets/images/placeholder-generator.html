@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placeholder Image Generator</title>
+</head>
+<body>
+    <h1>Placeholder Images Generator</h1>
+    <p>Use this file to generate placeholder images for your portfolio. You can:</p>
+    <ol>
+        <li>Take screenshots of the canvases below</li>
+        <li>Save them as project1.jpg, project2.jpg, etc.</li>
+        <li>Or create your own images using design tools like Figma or Canva</li>
+        <li>Or use free stock photos from Unsplash, Pexels, or Pixabay</li>
+    </ol>
+
+    <h2>Recommended Image Sizes:</h2>
+    <ul>
+        <li><strong>Project Images:</strong> 800x600px or 1200x900px</li>
+        <li><strong>Avatar/Profile:</strong> 400x400px</li>
+        <li><strong>OG Image (Social Sharing):</strong> 1200x630px</li>
+        <li><strong>Favicon:</strong> 32x32px or 64x64px</li>
+    </ul>
+
+    <h2>Free Image Resources:</h2>
+    <ul>
+        <li><a href="https://unsplash.com/" target="_blank">Unsplash</a> - Free high-quality photos</li>
+        <li><a href="https://www.pexels.com/" target="_blank">Pexels</a> - Free stock photos</li>
+        <li><a href="https://pixabay.com/" target="_blank">Pixabay</a> - Free images and videos</li>
+        <li><a href="https://undraw.co/" target="_blank">unDraw</a> - Free illustrations</li>
+        <li><a href="https://www.flaticon.com/" target="_blank">Flaticon</a> - Free icons</li>
+        <li><a href="https://placeholder.com/" target="_blank">Placeholder.com</a> - Quick placeholder images</li>
+    </ul>
+
+    <h2>Sample Placeholders:</h2>
+    
+    <div style="margin: 20px 0;">
+        <h3>Project 1 - E-commerce Website</h3>
+        <canvas id="canvas1" width="800" height="600" style="border: 2px solid #ccc;"></canvas>
+    </div>
+
+    <div style="margin: 20px 0;">
+        <h3>Project 2 - Weather App</h3>
+        <canvas id="canvas2" width="800" height="600" style="border: 2px solid #ccc;"></canvas>
+    </div>
+
+    <div style="margin: 20px 0;">
+        <h3>Project 3 - Task Manager</h3>
+        <canvas id="canvas3" width="800" height="600" style="border: 2px solid #ccc;"></canvas>
+    </div>
+
+    <div style="margin: 20px 0;">
+        <h3>Project 4 - Restaurant Website</h3>
+        <canvas id="canvas4" width="800" height="600" style="border: 2px solid #ccc;"></canvas>
+    </div>
+
+    <div style="margin: 20px 0;">
+        <h3>Avatar Circle</h3>
+        <canvas id="avatar" width="400" height="400" style="border: 2px solid #ccc;"></canvas>
+    </div>
+
+    <script>
+        // Project 1 - E-commerce
+        const canvas1 = document.getElementById('canvas1');
+        const ctx1 = canvas1.getContext('2d');
+        const gradient1 = ctx1.createLinearGradient(0, 0, 800, 600);
+        gradient1.addColorStop(0, '#3b82f6');
+        gradient1.addColorStop(1, '#8b5cf6');
+        ctx1.fillStyle = gradient1;
+        ctx1.fillRect(0, 0, 800, 600);
+        ctx1.fillStyle = 'white';
+        ctx1.font = 'bold 48px Arial';
+        ctx1.textAlign = 'center';
+        ctx1.fillText('E-commerce Website', 400, 280);
+        ctx1.font = '24px Arial';
+        ctx1.fillText('React • Node.js • MongoDB', 400, 340);
+
+        // Project 2 - Weather App
+        const canvas2 = document.getElementById('canvas2');
+        const ctx2 = canvas2.getContext('2d');
+        const gradient2 = ctx2.createLinearGradient(0, 0, 800, 600);
+        gradient2.addColorStop(0, '#10b981');
+        gradient2.addColorStop(1, '#3b82f6');
+        ctx2.fillStyle = gradient2;
+        ctx2.fillRect(0, 0, 800, 600);
+        ctx2.fillStyle = 'white';
+        ctx2.font = 'bold 48px Arial';
+        ctx2.textAlign = 'center';
+        ctx2.fillText('Weather App', 400, 280);
+        ctx2.font = '24px Arial';
+        ctx2.fillText('JavaScript • API • CSS3', 400, 340);
+
+        // Project 3 - Task Manager
+        const canvas3 = document.getElementById('canvas3');
+        const ctx3 = canvas3.getContext('2d');
+        const gradient3 = ctx3.createLinearGradient(0, 0, 800, 600);
+        gradient3.addColorStop(0, '#8b5cf6');
+        gradient3.addColorStop(1, '#ec4899');
+        ctx3.fillStyle = gradient3;
+        ctx3.fillRect(0, 0, 800, 600);
+        ctx3.fillStyle = 'white';
+        ctx3.font = 'bold 48px Arial';
+        ctx3.textAlign = 'center';
+        ctx3.fillText('Task Manager App', 400, 280);
+        ctx3.font = '24px Arial';
+        ctx3.fillText('React • LocalStorage', 400, 340);
+
+        // Project 4 - Restaurant
+        const canvas4 = document.getElementById('canvas4');
+        const ctx4 = canvas4.getContext('2d');
+        const gradient4 = ctx4.createLinearGradient(0, 0, 800, 600);
+        gradient4.addColorStop(0, '#f59e0b');
+        gradient4.addColorStop(1, '#ef4444');
+        ctx4.fillStyle = gradient4;
+        ctx4.fillRect(0, 0, 800, 600);
+        ctx4.fillStyle = 'white';
+        ctx4.font = 'bold 48px Arial';
+        ctx4.textAlign = 'center';
+        ctx4.fillText('Restaurant Website', 400, 280);
+        ctx4.font = '24px Arial';
+        ctx4.fillText('HTML • CSS • JavaScript', 400, 340);
+
+        // Avatar
+        const avatarCanvas = document.getElementById('avatar');
+        const ctxAvatar = avatarCanvas.getContext('2d');
+        const gradientAvatar = ctxAvatar.createLinearGradient(0, 0, 400, 400);
+        gradientAvatar.addColorStop(0, '#3b82f6');
+        gradientAvatar.addColorStop(1, '#8b5cf6');
+        ctxAvatar.fillStyle = gradientAvatar;
+        ctxAvatar.beginPath();
+        ctxAvatar.arc(200, 200, 180, 0, Math.PI * 2);
+        ctxAvatar.fill();
+        ctxAvatar.fillStyle = 'white';
+        ctxAvatar.font = 'bold 120px Arial';
+        ctxAvatar.textAlign = 'center';
+        ctxAvatar.textBaseline = 'middle';
+        ctxAvatar.fillText('YN', 200, 200);
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        canvas {
+            display: block;
+            margin: 10px 0;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #3b82f6;
+        }
+        a {
+            color: #3b82f6;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</body>
+</html>

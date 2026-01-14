@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Website - Project Details | Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <style>
+        /* Project Detail Page Specific Styles */
+        .project-detail {
+            padding: calc(var(--header-height) + 2rem) 0 var(--space-4);
+            min-height: 100vh;
+        }
+        
+        .project-detail__header {
+            text-align: center;
+            margin-bottom: var(--space-3);
+        }
+        
+        .project-detail__title {
+            font-size: var(--h1-font-size);
+            margin-bottom: var(--space-1);
+        }
+        
+        .project-detail__subtitle {
+            color: var(--text-color-light);
+            font-size: var(--normal-font-size);
+        }
+        
+        .project-detail__meta {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-2);
+            margin-top: var(--space-1);
+            flex-wrap: wrap;
+        }
+        
+        .meta__item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-color-light);
+            font-size: var(--small-font-size);
+        }
+        
+        .meta__item i {
+            color: var(--primary-color);
+        }
+        
+        .project-detail__actions {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-1);
+            margin-top: var(--space-2);
+            flex-wrap: wrap;
+        }
+        
+        .project-detail__hero {
+            width: 100%;
+            height: 500px;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            margin-bottom: var(--space-3);
+        }
+        
+        .project-detail__hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-detail__content {
+            display: grid;
+            gap: var(--space-3);
+        }
+        
+        .content__section {
+            background: var(--card-color);
+            padding: var(--space-2-5);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .section__title {
+            font-size: var(--h3-font-size);
+            margin-bottom: var(--space-1-5);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .section__title i {
+            color: var(--primary-color);
+        }
+        
+        .section__text {
+            color: var(--text-color-light);
+            line-height: 1.8;
+            margin-bottom: var(--space-1);
+        }
+        
+        .features__list, .learnings__list {
+            display: grid;
+            gap: var(--space-1);
+        }
+        
+        .features__item, .learnings__item {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-1);
+            padding: var(--space-1);
+            background: var(--container-color);
+            border-radius: var(--radius-lg);
+            transition: transform var(--transition-normal);
+        }
+        
+        .features__item:hover, .learnings__item:hover {
+            transform: translateX(10px);
+        }
+        
+        .features__item i, .learnings__item i {
+            color: var(--accent-color);
+            font-size: 1.25rem;
+            margin-top: 0.25rem;
+        }
+        
+        .item__content h4 {
+            font-size: var(--normal-font-size);
+            font-weight: var(--font-semi-bold);
+            margin-bottom: 0.25rem;
+        }
+        
+        .item__content p {
+            font-size: var(--small-font-size);
+            color: var(--text-color-light);
+        }
+        
+        .tech__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: var(--space-1-5);
+        }
+        
+        .tech__item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            padding: var(--space-1-5);
+            background: var(--container-color);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            transition: all var(--transition-normal);
+        }
+        
+        .tech__item:hover {
+            transform: translateY(-5px);
+            background: var(--primary-color);
+            color: #ffffff;
+        }
+        
+        .tech__item i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+        }
+        
+        .tech__item:hover i {
+            color: #ffffff;
+        }
+        
+        .tech__item span {
+            font-weight: var(--font-semi-bold);
+        }
+        
+        .challenges__list {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-1-5);
+        }
+        
+        .challenge__item {
+            padding: var(--space-1-5);
+            background: var(--container-color);
+            border-left: 4px solid var(--primary-color);
+            border-radius: var(--radius-md);
+        }
+        
+        .challenge__item h4 {
+            font-size: var(--normal-font-size);
+            font-weight: var(--font-semi-bold);
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        
+        .challenge__item p {
+            font-size: var(--small-font-size);
+            color: var(--text-color-light);
+            line-height: 1.6;
+        }
+        
+        .gallery__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-1-5);
+        }
+        
+        .gallery__item {
+            position: relative;
+            height: 200px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            cursor: pointer;
+            transition: transform var(--transition-normal);
+        }
+        
+        .gallery__item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery__item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery__overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(59, 130, 246, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity var(--transition-normal);
+        }
+        
+        .gallery__item:hover .gallery__overlay {
+            opacity: 1;
+        }
+        
+        .gallery__overlay i {
+            font-size: 2rem;
+            color: #ffffff;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary-color);
+            font-weight: var(--font-semi-bold);
+            transition: gap var(--transition-fast);
+        }
+        
+        .back-button:hover {
+            gap: 1rem;
+        }
+        
+        @media screen and (max-width: 768px) {
+            .project-detail__hero {
+                height: 300px;
+            }
+            
+            .project-detail__meta {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .tech__grid {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Navigation Header -->
+    <header class="header scroll-header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav__logo">
+                <span class="logo-text">Portfolio</span>
+            </a>
+            
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Project Detail Content -->
+    <section class="project-detail">
+        <div class="container">
+            
+            <!-- Back Button -->
+            <a href="../index.html#projects" class="back-button">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            
+            <!-- Project Header -->
+            <div class="project-detail__header">
+                <h1 class="project-detail__title">E-commerce Website</h1>
+                <p class="project-detail__subtitle">
+                    A modern and responsive e-commerce platform with product filtering, cart functionality, and checkout process.
+                </p>
+                
+                <div class="project-detail__meta">
+                    <div class="meta__item">
+                        <i class="fas fa-calendar"></i>
+                        <span>November 2024</span>
+                    </div>
+                    <div class="meta__item">
+                        <i class="fas fa-code"></i>
+                        <span>Full Stack Development</span>
+                    </div>
+                    <div class="meta__item">
+                        <i class="fas fa-clock"></i>
+                        <span>3 Weeks</span>
+                    </div>
+                </div>
+                
+                <div class="project-detail__actions">
+                    <a href="https://demo-link.com" target="_blank" class="btn btn--primary">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/yourusername/project1" target="_blank" class="btn btn--secondary">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Hero Image -->
+            <div class="project-detail__hero">
+                <img src="../assets/images/project1.jpg" alt="E-commerce Website Screenshot">
+            </div>
+            
+            <!-- Project Content -->
+            <div class="project-detail__content">
+                
+                <!-- Overview Section -->
+                <div class="content__section">
+                    <h2 class="section__title">
+                        <i class="fas fa-info-circle"></i>
+                        Project Overview
+                    </h2>
+                    <p class="section__text">
+                        This e-commerce website is a full-featured online shopping platform designed to provide a seamless 
+                        shopping experience. The project was built from scratch using modern web technologies and follows 
+                        best practices for responsive design and user experience.
+                    </p>
+                    <p class="section__text">
+                        The website includes essential e-commerce features such as product browsing, advanced filtering, 
+                        shopping cart management, user authentication, and a secure checkout process. The design is clean, 
+                        modern, and optimized for both desktop and mobile devices.
+                    </p>
+                </div>
+                
+                <!-- Features Section -->
+                <div class="content__section">
+                    <h2 class="section__title">
+                        <i class="fas fa-star"></i>
+                        Key Features
+                    </h2>
+                    <div class="features__list">
+                        <div class="features__item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="item__content">
+                                <h4>Product Catalog</h4>
+                                <p>Browse through a wide range of products with detailed descriptions, images, and pricing information.</p>
+                            </div>
+                        </div>
+                        <div class="features__item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="item__content">
+                                <h4>Advanced Filtering</h4>
+                                <p>Filter products by category, price range, ratings, and availability for quick product discovery.</p>
+                            </div>
+                        </div>
+                        <div class="features__item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="item__content">
+                                <h4>Shopping Cart</h4>
+                                <p>Add items to cart, update quantities, and view total cost before proceeding to checkout.</p>
+                            </div>
+                        </div>
+                        <div class="features__item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="item__content">
+                                <h4>User Authentication</h4>
+                                <p>Secure user registration and login system with password encryption and session management.</p>
+                            </div>
+                        </div>
+                        <div class="features__item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="item__content">
+                                <h4>Responsive Design</h4>
+                                <p>Fully responsive interface that works seamlessly across all devices and screen sizes.</p>
+                            </div>
+                        </div>
+                        <div class="features__item">
+                            <i class="fas fa-check-circle"></i>
+                            <div class="item__content">
+                                <h4>Payment Integration</h4>
+                                <p>Integrated payment gateway for secure and convenient online transactions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tech Stack Section -->
+                <div class="content__section">
+                    <h2 class="section__title">
+                        <i class="fas fa-layer-group"></i>
+                        Tech Stack
+                    </h2>
+                    <div class="tech__grid">
+                        <div class="tech__item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="tech__item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech__item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="tech__item">
+                            <i class="fas fa-server"></i>
+                            <span>Express</span>
+                        </div>
+                        <div class="tech__item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="tech__item">
+                            <i class="fab fa-stripe"></i>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Challenges Section -->
+                <div class="content__section">
+                    <h2 class="section__title">
+                        <i class="fas fa-puzzle-piece"></i>
+                        Challenges & Solutions
+                    </h2>
+                    <div class="challenges__list">
+                        <div class="challenge__item">
+                            <h4>Challenge: State Management</h4>
+                            <p>
+                                Managing the shopping cart state across multiple components was complex. I solved this by 
+                                implementing React Context API with custom hooks, making state management cleaner and more efficient.
+                            </p>
+                        </div>
+                        <div class="challenge__item">
+                            <h4>Challenge: Payment Integration</h4>
+                            <p>
+                                Integrating a secure payment system required understanding PCI compliance and API integration. 
+                                I used Stripe's well-documented API and followed security best practices.
+                            </p>
+                        </div>
+                        <div class="challenge__item">
+                            <h4>Challenge: Performance Optimization</h4>
+                            <p>
+                                Loading hundreds of products caused performance issues. I implemented pagination, lazy loading, 
+                                and image optimization to improve load times and overall performance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- What I Learned Section -->
+                <div class="content__section">
+                    <h2 class="section__title">
+                        <i class="fas fa-graduation-cap"></i>
+                        What I Learned
+                    </h2>
+                    <div class="learnings__list">
+                        <div class="learnings__item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div class="item__content">
+                                <h4>Full Stack Development</h4>
+                                <p>Gained hands-on experience building both frontend and backend components of a complex application.</p>
+                            </div>
+                        </div>
+                        <div class="learnings__item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div class="item__content">
+                                <h4>API Design</h4>
+                                <p>Learned how to design RESTful APIs with proper authentication, error handling, and documentation.</p>
+                            </div>
+                        </div>
+                        <div class="learnings__item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div class="item__content">
+                                <h4>Database Management</h4>
+                                <p>Improved my skills in MongoDB, including schema design, indexing, and query optimization.</p>
+                            </div>
+                        </div>
+                        <div class="learnings__item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div class="item__content">
+                                <h4>Security Best Practices</h4>
+                                <p>Implemented authentication, authorization, input validation, and secure payment processing.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Screenshots Gallery -->
+                <div class="content__section">
+                    <h2 class="section__title">
+                        <i class="fas fa-images"></i>
+                        Screenshots Gallery
+                    </h2>
+                    <div class="gallery__grid">
+                        <div class="gallery__item">
+                            <img src="../assets/images/project1.jpg" alt="Homepage">
+                            <div class="gallery__overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="gallery__item">
+                            <img src="../assets/images/project1.jpg" alt="Product Listing">
+                            <div class="gallery__overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="gallery__item">
+                            <img src="../assets/images/project1.jpg" alt="Product Detail">
+                            <div class="gallery__overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="gallery__item">
+                            <img src="../assets/images/project1.jpg" alt="Shopping Cart">
+                            <div class="gallery__overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="gallery__item">
+                            <img src="../assets/images/project1.jpg" alt="Checkout Page">
+                            <div class="gallery__overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="gallery__item">
+                            <img src="../assets/images/project1.jpg" alt="User Dashboard">
+                            <div class="gallery__overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">
+                    &copy; 2025 <span class="footer__name">Your Name</span>. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    
+</body>
+</html>

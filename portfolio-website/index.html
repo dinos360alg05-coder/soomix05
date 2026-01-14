@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of a Beginner Frontend Developer specializing in HTML, CSS, JavaScript, and React. View my projects and get in touch!">
+    <meta name="keywords" content="frontend developer, web developer, portfolio, HTML, CSS, JavaScript, React">
+    <meta name="author" content="Your Name">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Your Name - Frontend Developer Portfolio">
+    <meta property="og:description" content="Beginner Frontend Developer creating modern and responsive web applications">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Name - Frontend Developer Portfolio">
+    <meta name="twitter:description" content="Beginner Frontend Developer creating modern and responsive web applications">
+    <meta name="twitter:image" content="assets/images/og-image.jpg">
+    
+    <title>M.Kheireddine -Frontend Developer Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="alternate icon" type="image/png" href="assets/icons/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+    
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="profile-pic (2).png" class="nav__logo">
+                <span class="logo-text">SOOMIX portfolio</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                
+                <!-- Close button for mobile -->
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__actions">
+                <!-- Dark/Light Mode Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main class="main">
+        
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content" data-aos="fade-right">
+                    <h1 class="hero__title">
+                        Hi, I'm <span class="hero__name">M.Kheireddine</span>
+                    </h1>
+                    <h2 class="hero__subtitle">Beginner Frontend Developer</h2>
+                    <p class="hero__description">
+                        you can call me SOOMIX.Passionate about creating beautiful, functional, and user-friendly web experiences. 
+                        Currently learning and building projects with modern web technologies.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#contact" class="btn btn--primary">
+                            <i class="fas fa-paper-plane"></i> Hire Me
+                        </a>
+                        <a href="#projects" class="btn btn--secondary">
+                            <i class="fas fa-folder-open"></i> View Projects
+                        </a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="hero__socials">
+                        <a href="https://github.com/dinos360alg05-coder" target="_blank" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/merabet-dino-24482b398/" target="_blank" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:dinos360alg05@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://instagram.com/4saiy" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero__image" data-aos="fade-left">
+                    <!-- Illustration or Avatar -->
+                    <div class="hero__avatar">
+                        <div class="avatar-circle"></div>
+                        <img src="profile-pic (2).png" alt="Developer illustration" class="avatar-img">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-down" data-aos="fade-up" data-aos-delay="300">
+                <a href="#about">
+                    <span class="scroll-text">Scroll Down</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </section>
+        
+        <!-- ABOUT ME SECTION -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">About Me</h2>
+                <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Get to know more about who I am and what I do
+                </p>
+                
+                <div class="about__content">
+                    <div class="about__text" data-aos="fade-right">
+                        <p class="about__description">
+                            Hi! I'm a passionate beginner frontend developer with a strong desire to learn and grow in the world of web development. 
+                            I love turning ideas into reality through clean code and beautiful design.
+                        </p>
+                        <p class="about__description">
+                            I'm currently focusing on mastering the fundamentals of web development while exploring modern frameworks and tools. 
+                            My goal is to become a proficient full-stack developer and contribute to meaningful projects.
+                        </p>
+                        
+                        <div class="about__goals">
+                            <h3 class="about__goals-title">Current Goals:</h3>
+                            <ul class="goals__list">
+                                <li><i class="fas fa-check-circle"></i> Master React and modern JavaScript</li>
+                                <li><i class="fas fa-check-circle"></i> Learn backend development with Node.js</li>
+                                <li><i class="fas fa-check-circle"></i> Build real-world projects for my portfolio</li>
+                                <li><i class="fas fa-check-circle"></i> Contribute to open-source projects</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="about__tools" data-aos="fade-left">
+                        <h3 class="tools__title">Tools I Use</h3>
+                        <div class="tools__grid">
+                            <div class="tool__item">
+                                <i class="fab fa-git-alt"></i>
+                                <span>Git</span>
+                            </div>
+                            <div class="tool__item">
+                                <i class="fas fa-code"></i>
+                                <span>VS Code</span>
+                            </div>
+                            <div class="tool__item">
+                                <i class="fab fa-npm"></i>
+                                <span>npm</span>
+                            </div>
+                            <div class="tool__item">
+                                <i class="fab fa-figma"></i>
+                                <span>Figma</span>
+                            </div>
+                            <div class="tool__item">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </div>
+                            <div class="tool__item">
+                                <i class="fas fa-terminal"></i>
+                                <span>Terminal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Skills</h2>
+                <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Technologies and tools I work with
+                </p>
+                
+                <div class="skills__container">
+                    
+                    <!-- Frontend Skills -->
+                    <div class="skills__category" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="category__title">
+                            <i class="fas fa-laptop-code"></i> Frontend Development
+                        </h3>
+                        <div class="skills__list">
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">HTML5</span>
+                                    <span class="skill__percentage">90%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">CSS3 / SASS</span>
+                                    <span class="skill__percentage">85%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">JavaScript</span>
+                                    <span class="skill__percentage">75%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">React</span>
+                                    <span class="skill__percentage">70%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">Responsive Design</span>
+                                    <span class="skill__percentage">85%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Backend Skills -->
+                    <div class="skills__category" data-aos="fade-up" data-aos-delay="300">
+                        <h3 class="category__title">
+                            <i class="fas fa-server"></i> Backend Development
+                        </h3>
+                        <div class="skills__list">
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">Node.js</span>
+                                    <span class="skill__percentage">60%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">Express.js</span>
+                                    <span class="skill__percentage">55%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">MongoDB</span>
+                                    <span class="skill__percentage">50%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill__item">
+                                <div class="skill__header">
+                                    <span class="skill__name">REST APIs</span>
+                                    <span class="skill__percentage">65%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Other Tools -->
+                    <div class="skills__category" data-aos="fade-up" data-aos-delay="400">
+                        <h3 class="category__title">
+                            <i class="fas fa-tools"></i> Other Tools & Skills
+                        </h3>
+                        <div class="skills__badges">
+                            <span class="badge"><i class="fab fa-git-alt"></i> Git & GitHub</span>
+                            <span class="badge"><i class="fab fa-npm"></i> npm</span>
+                            <span class="badge"><i class="fab fa-figma"></i> Figma</span>
+                            <span class="badge"><i class="fas fa-terminal"></i> Command Line</span>
+                            <span class="badge"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+                            <span class="badge"><i class="fas fa-universal-access"></i> Web Accessibility</span>
+                            <span class="badge"><i class="fas fa-search"></i> SEO Basics</span>
+                            <span class="badge"><i class="fas fa-cogs"></i> Webpack</span>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Projects</h2>
+                <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Check out my recent work
+                </p>
+                
+                <div class="projects__grid">
+                    
+                    <!-- Project Card 1 -->
+                    <article class="project__card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project__image">
+                            <img src="Gemini_Generated_Image_2xpx7v2xpx7v2xpx.png" alt="E-commerce Website">
+                            <div class="project__overlay">
+                                <a href="projects/project1.html" class="overlay__link">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">1st Website</h3>
+                            <p class="project__description">
+                                A simple and modern portfolio website showcasing my first steps in web development. Built with HTML, CSS, and JavaScript, it highlights my projects and passion for learning.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="https://dinos360alg05-coder.github.io/soomix/index.html" target="_blank" class="project__btn" aria-label="View live demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/dinos360alg05-coder" target="_blank" class="project__btn" aria-label="View GitHub repository">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project Card 2 -->
+                    <article class="project__card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project__image">
+                            <img src="download.jpeg" alt="Weather App">
+                            <div class="project__overlay">
+                                <a href="projects/project2.html" class="overlay__link">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Weather App</h3>
+                            <p class="project__description">
+                                A clean weather application that displays real-time weather data using API integration with beautiful animations.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">Weather API</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="projects/project2.html"_blank" class="project__btn" aria-label="View live demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/yourusername/project2" target="_blank" class="project__btn" aria-label="View GitHub repository">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project Card 3 -->
+                    <article class="project__card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="project__image">
+                            <img src="images.jpeg" alt="Task Manager">
+                            <div class="project__overlay">
+                                <a href="projects/project3.html" class="overlay__link">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Blox Fruit GUID</h3>
+                            <p class="project__description">
+                                A fast and beginner-friendly Blox Fruits guide that helps you master fruits, fighting styles, maps, and leveling routes. Packed with stats, tips, and updates — everything you need to progress faster and play smarter.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">LocalStorage</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="https://demo-link.com" target="_blank" class="project__btn" aria-label="View live demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/yourusername/project3" target="_blank" class="project__btn" aria-label="View GitHub repository">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project Card 4 -->
+                    <article class="project__card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="project__image">
+                            <img src="Screenshot 2025-11-11 001151.png" alt="Restaurant Website">
+                            <div class="project__overlay">
+                                <a href="projects/project4.html" class="overlay__link">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Tutorial Website</h3>
+                            <p class="project__description">
+                                 An easy-to-use app that helps you build modern websites quickly, offering templates, tools, and smart tips — perfect for beginners and efficient for pros.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">GSAP</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="https://demo-link.com" target="_blank" class="project__btn" aria-label="View live demo">
+                                    <i class="fas fa-external-link-alt"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/yourusername/project4" target="_blank" class="project__btn" aria-label="View GitHub repository">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Get In Touch</h2>
+                <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Let's work together!
+                </p>
+                
+                <div class="contact__container">
+                    
+                    <!-- Contact Info -->
+                    <div class="contact__info" data-aos="fade-right">
+                        <h3 class="contact__info-title">Contact Information</h3>
+                        <p class="contact__info-text">
+                            Feel free to reach out to me for any opportunities, collaborations, or just to say hello! 
+                            I'm always excited to connect with fellow developers and potential clients.
+                        </p>
+                        
+                        <div class="contact__cards">
+                            <div class="contact__card">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:dinos360alg05@gmail.com">dinos360alg05@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__card">
+                                <i class="fab fa-github"></i>
+                                <div>
+                                    <h4>GitHub</h4>
+                                    <a href="https://github.com/dinos360alg05-coder" target="_blank">@dinos360alg05</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__card">
+                                <i class="fab fa-linkedin"></i>
+                                <div>
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/merabet-dino-24482b398/" target="_blank">soomix</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Links -->
+                        <div class="contact__socials">
+                            <a href="https://github.com/dinos360alg05-coder" target="_blank" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/merabet-dino-24482b398/" target="_blank" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://twitter.com/soomix05" target="_blank" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://instagram.com/4saiy" target="_blank" class="social-link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <form class="contact__form" id="contact-form" data-aos="fade-left">
+                        <div class="form__group">
+                            <label for="name" class="form__label">SOOMIX</label>
+                            <input type="text" id="name" name="name" class="form__input" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="email" class="form__label">Your Email</label>
+                            <input type="email" id="email" name="email" class="form__input" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="subject" class="form__label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form__input" placeholder="Project Inquiry" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Message</label>
+                            <textarea id="message" name="message" class="form__input form__textarea" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary form__submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        
+                        <!-- Form Response Message -->
+                        <div class="form__message" id="form-message"></div>
+                    </form>
+                    
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">
+                    &copy; 2025 <span class="footer__name">M.Keireddine</span>. All rights reserved.
+                </p>
+                <p class="footer__text">
+                    Built with <i class="fas fa-heart"></i> using HTML, CSS, and JavaScript
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- EmailJS SDK (for contact form) -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>
